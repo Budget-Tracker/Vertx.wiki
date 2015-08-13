@@ -45,11 +45,11 @@
       include: [
          {
               "id":34198341935153,
-              "title":Fiam
+              "title":Son
          },  
          {
               "id":23521532362642,
-              "title":Lányom
+              "title":somebody
          },         
       ]
     }
