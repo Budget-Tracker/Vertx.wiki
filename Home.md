@@ -1,4 +1,6 @@
     budget {
+       id : 837282395924835,
+       title : "MyBudget",
        owners : [
         {
           id: 'asdf@gmail.com',
@@ -39,5 +41,9 @@
               unit : "month"
           }
        }
+      ],
+      include: [
+         34198341935153,
+         23521532362642
       ]
     }
