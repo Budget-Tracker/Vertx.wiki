@@ -23,7 +23,8 @@
         { 
           title: "Debt",
           type: "cost",
-          value: 40000,
+          value: 130,
+          currency : "eur",
           date: "04/11/15",
           reminders : [
             { 
