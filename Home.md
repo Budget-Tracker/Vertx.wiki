@@ -15,6 +15,7 @@
       data : [
         {  
           title: "Kids' toys",
+          addedBy: "asdf@gmail.com",
           comments : [{id:"asdf@gmail.com", text:"Such a great discount!"}],
           value : 2500,
           type : "cost",
